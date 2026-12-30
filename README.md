@@ -13,7 +13,7 @@ Plain HTML, CSS and JavaScript. No frameworks, no build step.
 
 - Black and white design, mobile-first and responsive; the colour comes only from real project screenshots
 - **Selected work:** the main projects (Lynceus, Maze, Janus, Mnemosyne) as case studies with large screenshots, highlights and tech
-- **More projects:** a grid of every other public project with a thumbnail (greyscale until hovered, on devices that can hover)
+- **More projects:** every other project in seven groups by what it is for (security, small businesses, data, files, assistants, daily life, media), with jump links and a thumbnail (greyscale until hovered, on devices that can hover)
 - Screenshots open in a lightbox (`<dialog>`), images are lazy-loaded WebP or SVG with fixed dimensions (no layout shift)
 - Hero collage of real screenshots, section navigation in the header
 - Light and dark mode: follows the system preference, has a toggle, and remembers the choice in `localStorage`

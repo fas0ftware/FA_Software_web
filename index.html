@@ -98,7 +98,7 @@
           </figure>
           <div class="case__body">
             <p class="case__meta"><span class="tag">Version 2.7</span><span>Network security</span></p>
-            <h3 class="case__title">Lynceus</h3>
+            <h3 class="case__title" id="case-lynceus">Lynceus</h3>
             <p class="case__text">Named after the Argonaut who could see through walls. Lynceus knows every device on your Wi-Fi, checks each one for open ports and pushes an alert to your phone when something new shows up. Then it tells you what to do about it.</p>
             <ul class="case__points">
               <li>Security advisor: risk level, explanation and step-by-step fix for 29 ports</li>
@@ -120,7 +120,7 @@
           </figure>
           <div class="case__body">
             <p class="case__meta"><span class="tag">Version 0.3.1</span><span>Honeypot</span></p>
-            <h3 class="case__title">Maze</h3>
+            <h3 class="case__title" id="case-maze">Maze</h3>
             <p class="case__text">A fake login page in layers. Attackers find "passwords" that lead deeper, every answer gets slower, and every move is logged. Nobody at home has a reason to log in, so every attempt is a signal.</p>
             <ul class="case__points">
               <li>C engine with Argon2id and constant-time checks (no timing leaks)</li>
@@ -143,7 +143,7 @@
           </figure>
           <div class="case__body">
             <p class="case__meta"><span class="tag">Version 1.11</span><span>Port scanner</span></p>
-            <h3 class="case__title">Janus</h3>
+            <h3 class="case__title" id="case-janus">Janus</h3>
             <p class="case__text">A dependency-free port scanner written in C, with a browser interface on top. One pool of worker threads covers every host at once, so a silent subnet costs one timeout instead of hundreds.</p>
             <ul class="case__points">
               <li>Names what really runs on a port (OpenSSH 9.7, nginx 1.27) and checks TLS certificates, STARTTLS included</li>
@@ -168,7 +168,7 @@
           </figure>
           <div class="case__body">
             <p class="case__meta"><span class="tag">Version 0.5</span><span>Backup &amp; cryptography</span></p>
-            <h3 class="case__title">Mnemosyne</h3>
+            <h3 class="case__title" id="case-mnemosyne">Mnemosyne</h3>
             <p class="case__text">Encrypted backups that test their own restores. Named after the goddess of memory: a backup you have never restored is a hope, so checking that every byte comes back is part of the routine.</p>
             <ul class="case__points">
               <li>Content-defined chunks and keyed BLAKE3 ids: equal data is stored once, an unchanged backup of 3,857 files takes 0.4 s</li>
@@ -191,70 +191,22 @@
         <p class="section__index">02 / More projects</p>
         <h2 id="more-title" class="section__title">More projects</h2>
 
-        <ul class="cards">
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/Project_Hugnin" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/hugnin.webp" alt="Hugnin Web: 109 symbols on an RSI map from 0 to 100, with the oversold and overbought ones named" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">3.1</span> Signals</span>
-              <span class="card__title">Hugnin</span>
-              <span class="card__text">Scans 109 stocks and cryptos for RSI signals in one request: an RSI map in the browser, a terminal scanner and a Telegram bot for new signals.</span>
-              <span class="card__tech">Python · yfinance · Telegram</span>
-            </a>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/ariadne" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb card__thumb--icon"><img src="assets/projects/ariadne.webp" alt="Ariadne logo: a round labyrinth with a thread leading out to a ball of thread" width="800" height="800" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">1.1.1</span> Mobile app</span>
-              <span class="card__title">Ariadne</span>
-              <span class="card__text">Local-first self-development tracker for Android: hourly check-ins, scores, streaks, insights, backups.</span>
-              <span class="card__tech">React Native · Expo · TypeScript · SQLite</span>
-            </a>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/JUDA" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/juda.webp" alt="JUDA web interface with quick commands in Turkish" width="800" height="500" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.2.2</span> Smart home</span>
-              <span class="card__title">JUDA</span>
-              <span class="card__text">Smart-home assistant that understands Turkish commands, with roles, scenes and schedules. No AI needed for the lights.</span>
-              <span class="card__tech">Python · standard library</span>
-            </a>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/daedalus" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/daedalus.webp" alt="Daedalus Web: an answer with the sandbox run that verified it" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.2</span> AI agent</span>
-              <span class="card__title">Daedalus</span>
-              <span class="card__text">Coding assistant on Telegram and in the browser: Claude writes Python and runs it in a locked-down, network-less Docker sandbox.</span>
-              <span class="card__tech">Python · Claude API · Docker</span>
-            </a>
-          </li>
-          <li class="card">
-            <div class="card__link">
-              <span class="card__thumb"><img src="assets/projects/sphinx.webp" alt="Sphinx desktop app: a vault entry with its username and revealed password, copy buttons and the entry list behind it" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.3</span> Security · private repo</span>
-              <span class="card__title">Sphinx</span>
-              <span class="card__text">Password manager: Argon2id and ChaCha20-Poly1305, a click-to-start desktop app, encrypted sync between devices through a home server, breach checks that never send your password.</span>
-              <span class="card__tech">Rust · RustCrypto</span>
-            </div>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/Project_Heimdall" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/heimdall.webp" alt="Heimdall dashboard: price chart with moving averages, volume, RSI and MACD panels, and risk metrics" width="1400" height="875" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">2.0</span> Finance</span>
-              <span class="card__title">Heimdall</span>
-              <span class="card__text">Market dashboard for any Yahoo Finance symbol: RSI, MACD, crosses, risk numbers, and lump sum versus monthly investing.</span>
-              <span class="card__tech">Python · pandas · Streamlit · Plotly</span>
-            </a>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/olympos" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/olympos.webp" alt="Olympos dashboard: overall status, the findings that need attention first, and every project with its stage, version, tests, local changes, CI and next roadmap item" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.10</span> Dashboard</span>
-              <span class="card__title">Olympos</span>
-              <span class="card__text">One page for every project and home system: stages, test counts, unpushed work, CI jobs, backups, network watch, DNS filter, laptop security, events, health and notifications, problems first.</span>
-              <span class="card__tech">Python · standard library · GitHub GraphQL</span>
-            </a>
-          </li>
+        <nav class="groups-nav" aria-label="Kinds of projects">
+          <ul>
+            <li><a href="#security">Security and network <span class="groups-nav__count">7</span></a></li>
+            <li><a href="#business">For small businesses <span class="groups-nav__count">3</span></a></li>
+            <li><a href="#data">Data and markets <span class="groups-nav__count">5</span></a></li>
+            <li><a href="#computer">Files and computer <span class="groups-nav__count">4</span></a></li>
+            <li><a href="#assistants">Assistants and control <span class="groups-nav__count">6</span></a></li>
+            <li><a href="#daily">Daily life <span class="groups-nav__count">3</span></a></li>
+            <li><a href="#media">Media and fun <span class="groups-nav__count">4</span></a></li>
+          </ul>
+        </nav>
+
+        <section class="group" id="security" aria-labelledby="security-title">
+          <h3 id="security-title" class="group__title">Security and network</h3>
+          <p class="group__lead">Who is on the network, what is open, what went wrong. Also here: <a href="#case-lynceus">Lynceus</a>, <a href="#case-maze">Maze</a> and <a href="#case-janus">Janus</a>, shown above.</p>
+          <ul class="cards">
           <li class="card">
             <a class="card__link" href="https://github.com/fas0ftware/pythia" target="_blank" rel="noopener noreferrer">
               <span class="card__thumb"><img src="assets/projects/pythia.webp" alt="Pythia dashboard: queries and blocked queries in the last 24 hours, the most blocked ad and tracker domains, and the devices asking" width="1200" height="750" loading="lazy" decoding="async"></span>
@@ -283,57 +235,28 @@
             </a>
           </li>
           <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/hestia" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/hestia.webp" alt="Hestia page: each health check with its status, from disk space and temperatures to a worn battery, a nearly empty mouse and a failed service" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.8</span> System health</span>
-              <span class="card__title">Hestia</span>
-              <span class="card__text">Is this laptop healthy? Disk space and I/O errors, temperatures against each sensor's limits, battery wear, fans and heat throttling, memory, load and failed services; how many days until a disk is full, a phone alert only when something changes, and a live page.</span>
-              <span class="card__tech">Rust · /proc · /sys</span>
-            </a>
+            <div class="card__link">
+              <span class="card__thumb"><img src="assets/projects/sphinx.webp" alt="Sphinx desktop app: a vault entry with its username and revealed password, copy buttons and the entry list behind it" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.3</span> Security · private repo</span>
+              <span class="card__title">Sphinx</span>
+              <span class="card__text">Password manager: Argon2id and ChaCha20-Poly1305, a click-to-start desktop app, encrypted sync between devices through a home server, breach checks that never send your password.</span>
+              <span class="card__tech">Rust · RustCrypto</span>
+            </div>
           </li>
+          </ul>
+        </section>
+
+        <section class="group" id="business" aria-labelledby="business-title">
+          <h3 id="business-title" class="group__title">For small businesses</h3>
+          <p class="group__lead">A website, a check of the one you have, a bot that books appointments.</p>
+          <ul class="cards">
           <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/charon" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/charon.webp" alt="Charon window with the QR code, the link and what was received (a note and a photo), next to the download page on a phone" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.6</span> File sharing</span>
-              <span class="card__title">Charon</span>
-              <span class="card__text">Files between your laptop and phone over your own network, from a window or the terminal: a QR code, a secret one-time link that expires, TLS, and an upload page the other way round, notes shown once, and whole folders as one streamed .zip. No cloud, no account.</span>
-              <span class="card__tech">Rust · rustls · ring</span>
-            </a>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/iris" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/iris.webp" alt="Iris inbox: notifications from Cerberus, Themis, Hestia and Mnemosyne with their priority, repeats folded into one, messages held back in quiet hours and a morning digest" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.7</span> Notifications</span>
-              <span class="card__title">Iris</span>
-              <span class="card__text">One inbox for every home tool's alerts, speaking ntfy's protocol: repeats folded, quiet hours with a morning digest, per-tool minimums and rules by text, delivery to the phone and the desktop that never doubles, and a to-do list your tools fill that closes itself when the problem is gone, and a weekly summary.</span>
-              <span class="card__tech">Python · standard library · ntfy</span>
-            </a>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/chronos" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/chronos.webp" alt="Chronos page: commits, current and longest streak, this week against last week, a year of commits as a heatmap, and commits by hour and weekday" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.6</span> Productivity</span>
-              <span class="card__title">Chronos</span>
-              <span class="card__text">A diary of your commits across every repository on your machine, private and unpushed work included: streaks, this week against last, a heatmap safe to publish, a weekly goal, kinds of commits, two periods side by side, an evening nudge when a streak is at risk.</span>
-              <span class="card__tech">Python · standard library · git</span>
-            </a>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/mentor" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/mentor.webp" alt="Mentor on a phone: what to do now and next with a timeline of the day, the schedule editor, tasks from the computer with Done and Snooze, and settings" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.9</span> Phone app</span>
-              <span class="card__title">Mentor</span>
-              <span class="card__text">Your phone tells you what to do next: your daily schedule as hourly reminders with a Done button, the last seven days at a glance, and the to-do list your home tools fill, paired with a token over your own network. A dated study plan, and a Hero tab where what you study levels up your character.</span>
-              <span class="card__tech">TypeScript · React Native · Expo</span>
-            </a>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/galatea" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/galatea.webp" alt="Galatea office: each Claude Code session and each scheduled job at a desk, showing whether it is thinking, running a command, waiting for you or stuck, with a list of recent events" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.12</span> AI agents</span>
-              <span class="card__title">Galatea</span>
-              <span class="card__text">Watch your AI agents at work in a small office: who is thinking, writing, running a command or waiting for you, your scheduled jobs as little robots, and an assistant beside them, a holographic core you can talk to: it hears you on this computer (no audio leaves it), answers about your projects with Claude, works the computer (apps, volume, lock, tasks) and hands a one-sentence job to Claude Code. Hooks that send almost nothing and never block.</span>
-              <span class="card__tech">Python · standard library · three.js</span>
+            <a class="card__link" href="https://github.com/fas0ftware/arachne" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/arachne.webp" alt="First page of a made-up bicycle workshop built by Arachne: a large heading, call and WhatsApp buttons, and the opening hours of the week as bars" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.2</span> Websites</span>
+              <span class="card__title">Arachne</span>
+              <span class="card__text">Builds the website of a small business from one text file: several pages and languages, opening hours, prices and a contact form. Plain files without JavaScript that any host can serve.</span>
+              <span class="card__tech">Python · standard library · HTML and CSS</span>
             </a>
           </li>
           <li class="card">
@@ -342,6 +265,31 @@
               <span class="card__meta"><span class="tag">0.3</span> Websites</span>
               <span class="card__title">Aletheia</span>
               <span class="card__text">Checks a website and says what to fix in plain words: broken links, search engines, accessibility, security headers and speed. One HTML report to send, in English or Turkish; obeys robots.txt.</span>
+              <span class="card__tech">Python · standard library</span>
+            </a>
+          </li>
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/echo" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/echo.webp" alt="Echo booking a haircut in a chat: a question answered, the free days and times as buttons, the confirmation, and what the owner sees" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.2</span> Bots</span>
+              <span class="card__title">Echo</span>
+              <span class="card__text">Telegram bot for a small business: answers the everyday questions and books appointments day and night, offers only free times, reminds the customer and tells the owner. No AI service, no cost per message.</span>
+              <span class="card__tech">Python · standard library · Telegram</span>
+            </a>
+          </li>
+          </ul>
+        </section>
+
+        <section class="group" id="data" aria-labelledby="data-title">
+          <h3 id="data-title" class="group__title">Data and markets</h3>
+          <p class="group__lead">Collect it, clean it, see what it says.</p>
+          <ul class="cards">
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/demeter" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/demeter.webp" alt="Demeter: a short recipe for a made-up bookshop, and the rows it brings as an Excel table with prices, stock and links" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.3</span> Data</span>
+              <span class="card__title">Demeter</span>
+              <span class="card__text">Collects the rows of a website or a JSON API into Excel, CSV or JSON. A short recipe says what to collect, and the next run says what changed; obeys robots.txt and tells you when a column went missing.</span>
               <span class="card__tech">Python · standard library</span>
             </a>
           </li>
@@ -355,42 +303,6 @@
             </a>
           </li>
           <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/echo" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/echo.webp" alt="Echo booking a haircut in a chat: a question answered, the free days and times as buttons, the confirmation, and what the owner sees" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.2</span> Bots</span>
-              <span class="card__title">Echo</span>
-              <span class="card__text">Telegram bot for a small business: answers the everyday questions and books appointments day and night, offers only free times, reminds the customer and tells the owner. No AI service, no cost per message.</span>
-              <span class="card__tech">Python · standard library · Telegram</span>
-            </a>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/demeter" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/demeter.webp" alt="Demeter: a short recipe for a made-up bookshop, and the rows it brings as an Excel table with prices, stock and links" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.2</span> Data</span>
-              <span class="card__title">Demeter</span>
-              <span class="card__text">Collects the rows of a website or a JSON API into Excel, CSV or JSON. A short recipe says what to collect, and the next run says what changed; obeys robots.txt and tells you when a column went missing.</span>
-              <span class="card__tech">Python · standard library</span>
-            </a>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/eunomia" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/eunomia.webp" alt="Eunomia in a terminal: the plan for an untidy folder, the move, and the undo that brings six files back" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.1</span> Automation</span>
-              <span class="card__title">Eunomia</span>
-              <span class="card__text">Sorts files into folders by simple rules: invoices by client, photos by the day they were taken. Shows the plan first, never deletes or overwrites, and one command takes everything back.</span>
-              <span class="card__tech">Python · standard library</span>
-            </a>
-          </li>
-          <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/arachne" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/arachne.webp" alt="First page of a made-up bicycle workshop built by Arachne: a large heading, call and WhatsApp buttons, and the opening hours of the week as bars" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">0.1</span> Websites</span>
-              <span class="card__title">Arachne</span>
-              <span class="card__text">Builds the website of a small business from one text file: several pages and languages, opening hours, prices and a contact form. Plain files without JavaScript that any host can serve.</span>
-              <span class="card__tech">Python · standard library · HTML and CSS</span>
-            </a>
-          </li>
-          <li class="card">
             <a class="card__link" href="https://github.com/fas0ftware/Project_Orion" target="_blank" rel="noopener noreferrer">
               <span class="card__thumb"><img src="assets/projects/orion.webp" alt="Orion Web: watched products with their price against the target and a price history" width="1200" height="750" loading="lazy" decoding="async"></span>
               <span class="card__meta"><span class="tag">2.1</span> Price alerts</span>
@@ -400,21 +312,107 @@
             </a>
           </li>
           <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/Project_Dionysus" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/dionysus.webp" alt="Dionysus showing Istanbul's weather and the detected mood" width="800" height="500" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">2.0</span> Fun</span>
-              <span class="card__title">Dionysus</span>
-              <span class="card__text">Turns a city's live weather into a mood and a three-track playlist.</span>
-              <span class="card__tech">Python · Streamlit · OpenWeatherMap</span>
+            <a class="card__link" href="https://github.com/fas0ftware/Project_Heimdall" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/heimdall.webp" alt="Heimdall dashboard: price chart with moving averages, volume, RSI and MACD panels, and risk metrics" width="1400" height="875" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">2.0</span> Finance</span>
+              <span class="card__title">Heimdall</span>
+              <span class="card__text">Market dashboard for any Yahoo Finance symbol: RSI, MACD, crosses, risk numbers, and lump sum versus monthly investing.</span>
+              <span class="card__tech">Python · pandas · Streamlit · Plotly</span>
             </a>
           </li>
           <li class="card">
-            <a class="card__link" href="https://github.com/fas0ftware/Zarathustra_TTS" target="_blank" rel="noopener noreferrer">
-              <span class="card__thumb"><img src="assets/projects/zarathustra.webp" alt="Zarathustra Web: a narration playing with its current subtitle line highlighted" width="1200" height="750" loading="lazy" decoding="async"></span>
-              <span class="card__meta"><span class="tag">2.1</span> Audio</span>
-              <span class="card__title">Zarathustra</span>
-              <span class="card__text">Text-to-speech studio for long scripts: 300+ neural voices, timed subtitles, a narration library.</span>
-              <span class="card__tech">Python · Edge TTS</span>
+            <a class="card__link" href="https://github.com/fas0ftware/Project_Hugnin" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/hugnin.webp" alt="Hugnin Web: 109 symbols on an RSI map from 0 to 100, with the oversold and overbought ones named" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">3.1</span> Signals</span>
+              <span class="card__title">Hugnin</span>
+              <span class="card__text">Scans 109 stocks and cryptos for RSI signals in one request: an RSI map in the browser, a terminal scanner and a Telegram bot for new signals.</span>
+              <span class="card__tech">Python · yfinance · Telegram</span>
+            </a>
+          </li>
+          </ul>
+        </section>
+
+        <section class="group" id="computer" aria-labelledby="computer-title">
+          <h3 id="computer-title" class="group__title">Files and computer</h3>
+          <p class="group__lead">Tidy files, safe transfers, a healthy laptop. Also here: <a href="#case-mnemosyne">Mnemosyne</a>, shown above.</p>
+          <ul class="cards">
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/eunomia" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/eunomia.webp" alt="Eunomia in a terminal: the plan for an untidy folder, the move, and the undo that brings six files back" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.2</span> Automation</span>
+              <span class="card__title">Eunomia</span>
+              <span class="card__text">Sorts files into folders by simple rules: invoices by client, photos by the day they were taken. Shows the plan first, never deletes or overwrites, and one command takes everything back.</span>
+              <span class="card__tech">Python · standard library</span>
+            </a>
+          </li>
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/charon" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/charon.webp" alt="Charon window with the QR code, the link and what was received (a note and a photo), next to the download page on a phone" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.6</span> File sharing</span>
+              <span class="card__title">Charon</span>
+              <span class="card__text">Files between your laptop and phone over your own network, from a window or the terminal: a QR code, a secret one-time link that expires, TLS, and an upload page the other way round, notes shown once, and whole folders as one streamed .zip. No cloud, no account.</span>
+              <span class="card__tech">Rust · rustls · ring</span>
+            </a>
+          </li>
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/hestia" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/hestia.webp" alt="Hestia page: each health check with its status, from disk space and temperatures to a worn battery, a nearly empty mouse and a failed service" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.8</span> System health</span>
+              <span class="card__title">Hestia</span>
+              <span class="card__text">Is this laptop healthy? Disk space and I/O errors, temperatures against each sensor's limits, battery wear, fans and heat throttling, memory, load and failed services; how many days until a disk is full, a phone alert only when something changes, and a live page.</span>
+              <span class="card__tech">Rust · /proc · /sys</span>
+            </a>
+          </li>
+          </ul>
+        </section>
+
+        <section class="group" id="assistants" aria-labelledby="assistants-title">
+          <h3 id="assistants-title" class="group__title">Assistants and control</h3>
+          <p class="group__lead">Bots, agents and one place to see everything.</p>
+          <ul class="cards">
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/galatea" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/galatea.webp" alt="Galatea office: each Claude Code session and each scheduled job at a desk, showing whether it is thinking, running a command, waiting for you or stuck, with a list of recent events" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.12</span> AI agents</span>
+              <span class="card__title">Galatea</span>
+              <span class="card__text">Watch your AI agents at work in a small office: who is thinking, writing, running a command or waiting for you, your scheduled jobs as little robots, and an assistant beside them, a holographic core you can talk to: it hears you on this computer (no audio leaves it), answers about your projects with Claude, works the computer (apps, volume, lock, tasks) and hands a one-sentence job to Claude Code. Hooks that send almost nothing and never block.</span>
+              <span class="card__tech">Python · standard library · three.js</span>
+            </a>
+          </li>
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/daedalus" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/daedalus.webp" alt="Daedalus Web: an answer with the sandbox run that verified it" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.2</span> AI agent</span>
+              <span class="card__title">Daedalus</span>
+              <span class="card__text">Coding assistant on Telegram and in the browser: Claude writes Python and runs it in a locked-down, network-less Docker sandbox.</span>
+              <span class="card__tech">Python · Claude API · Docker</span>
+            </a>
+          </li>
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/JUDA" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/juda.webp" alt="JUDA web interface with quick commands in Turkish" width="800" height="500" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.2.2</span> Smart home</span>
+              <span class="card__title">JUDA</span>
+              <span class="card__text">Smart-home assistant that understands Turkish commands, with roles, scenes and schedules. No AI needed for the lights.</span>
+              <span class="card__tech">Python · standard library</span>
+            </a>
+          </li>
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/olympos" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/olympos.webp" alt="Olympos dashboard: overall status, the findings that need attention first, and every project with its stage, version, tests, local changes, CI and next roadmap item" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.10</span> Dashboard</span>
+              <span class="card__title">Olympos</span>
+              <span class="card__text">One page for every project and home system: stages, test counts, unpushed work, CI jobs, backups, network watch, DNS filter, laptop security, events, health and notifications, problems first.</span>
+              <span class="card__tech">Python · standard library · GitHub GraphQL</span>
+            </a>
+          </li>
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/iris" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/iris.webp" alt="Iris inbox: notifications from Cerberus, Themis, Hestia and Mnemosyne with their priority, repeats folded into one, messages held back in quiet hours and a morning digest" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.7</span> Notifications</span>
+              <span class="card__title">Iris</span>
+              <span class="card__text">One inbox for every home tool's alerts, speaking ntfy's protocol: repeats folded, quiet hours with a morning digest, per-tool minimums and rules by text, delivery to the phone and the desktop that never doubles, and a to-do list your tools fill that closes itself when the problem is gone, and a weekly summary.</span>
+              <span class="card__tech">Python · standard library · ntfy</span>
             </a>
           </li>
           <li class="card">
@@ -426,6 +424,56 @@
               <span class="card__tech">Python · Selenium</span>
             </a>
           </li>
+          </ul>
+        </section>
+
+        <section class="group" id="daily" aria-labelledby="daily-title">
+          <h3 id="daily-title" class="group__title">Daily life</h3>
+          <p class="group__lead">What to do next, and how the day went.</p>
+          <ul class="cards">
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/mentor" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/mentor.webp" alt="Mentor on a phone: what to do now and next with a timeline of the day, the schedule editor, tasks from the computer with Done and Snooze, and settings" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.9</span> Phone app</span>
+              <span class="card__title">Mentor</span>
+              <span class="card__text">Your phone tells you what to do next: your daily schedule as hourly reminders with a Done button, the last seven days at a glance, and the to-do list your home tools fill, paired with a token over your own network. A dated study plan, and a Hero tab where what you study levels up your character.</span>
+              <span class="card__tech">TypeScript · React Native · Expo</span>
+            </a>
+          </li>
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/ariadne" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb card__thumb--icon"><img src="assets/projects/ariadne.webp" alt="Ariadne logo: a round labyrinth with a thread leading out to a ball of thread" width="800" height="800" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">1.1.1</span> Mobile app</span>
+              <span class="card__title">Ariadne</span>
+              <span class="card__text">Local-first self-development tracker for Android: hourly check-ins, scores, streaks, insights, backups.</span>
+              <span class="card__tech">React Native · Expo · TypeScript · SQLite</span>
+            </a>
+          </li>
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/chronos" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/chronos.webp" alt="Chronos page: commits, current and longest streak, this week against last week, a year of commits as a heatmap, and commits by hour and weekday" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">0.6</span> Productivity</span>
+              <span class="card__title">Chronos</span>
+              <span class="card__text">A diary of your commits across every repository on your machine, private and unpushed work included: streaks, this week against last, a heatmap safe to publish, a weekly goal, kinds of commits, two periods side by side, an evening nudge when a streak is at risk.</span>
+              <span class="card__tech">Python · standard library · git</span>
+            </a>
+          </li>
+          </ul>
+        </section>
+
+        <section class="group" id="media" aria-labelledby="media-title">
+          <h3 id="media-title" class="group__title">Media and fun</h3>
+          <p class="group__lead">Voices, codes, music and video.</p>
+          <ul class="cards">
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/Zarathustra_TTS" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/zarathustra.webp" alt="Zarathustra Web: a narration playing with its current subtitle line highlighted" width="1200" height="750" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">2.1</span> Audio</span>
+              <span class="card__title">Zarathustra</span>
+              <span class="card__text">Text-to-speech studio for long scripts: 300+ neural voices, timed subtitles, a narration library.</span>
+              <span class="card__tech">Python · Edge TTS</span>
+            </a>
+          </li>
           <li class="card">
             <a class="card__link" href="https://github.com/fas0ftware/Project-Enigma" target="_blank" rel="noopener noreferrer">
               <span class="card__thumb card__thumb--icon"><img src="assets/projects/enigma.webp" alt="A Wi-Fi QR code made with Enigma" width="370" height="370" loading="lazy" decoding="async"></span>
@@ -433,6 +481,15 @@
               <span class="card__title">Enigma</span>
               <span class="card__text">QR codes for links and Wi-Fi networks from a small desktop app.</span>
               <span class="card__tech">Python · Tkinter</span>
+            </a>
+          </li>
+          <li class="card">
+            <a class="card__link" href="https://github.com/fas0ftware/Project_Dionysus" target="_blank" rel="noopener noreferrer">
+              <span class="card__thumb"><img src="assets/projects/dionysus.webp" alt="Dionysus showing Istanbul's weather and the detected mood" width="800" height="500" loading="lazy" decoding="async"></span>
+              <span class="card__meta"><span class="tag">2.0</span> Fun</span>
+              <span class="card__title">Dionysus</span>
+              <span class="card__text">Turns a city's live weather into a mood and a three-track playlist.</span>
+              <span class="card__tech">Python · Streamlit · OpenWeatherMap</span>
             </a>
           </li>
           <li class="card card--soon">
@@ -444,7 +501,8 @@
               <span class="card__tech">Python · ffmpeg · YouTube API</span>
             </div>
           </li>
-        </ul>
+          </ul>
+        </section>
       </div>
     </section>
 
